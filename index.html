@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job search, automated — Shruti Gautam</title>
+<meta name="description" content="Shruti Gautam, product leader in AI and commerce: an agentic job-search system built with two AI agents, a human in the loop, and 48 evals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+@keyframes segfill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+body{margin:0;background:#FFFFFF;-webkit-font-smoothing:antialiased}
+a{color:#0A0A0A}a:hover{color:#3A3A3C}
+h1,h2,h3{font-family:Inter,system-ui,sans-serif;letter-spacing:-0.025em}
+.seg{position:relative;min-height:44px;padding:0 18px;border:0;border-radius:999px;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;white-space:nowrap;cursor:pointer;transition:background 250ms,color 250ms,box-shadow 250ms;background:transparent;color:#6B6B70}
+.seg[aria-selected=true]{background:#fff;color:#5B4FC4;box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.04)}
+.track{position:absolute;left:18px;right:18px;bottom:6px;height:2px;border-radius:2px;background:#E8E8ED;overflow:hidden}
+.bar{display:block;width:100%;height:100%;background:#5B4FC4;transform-origin:left;transform:scaleX(0)}
+.seg[aria-selected=true] .bar.run{animation:segfill 8s linear forwards}
+.paused .bar{animation-play-state:paused!important}
+.slide{grid-area:1/1;align-self:center;display:block;width:100%;height:auto;border-radius:8px;transition:opacity 600ms,transform 600ms;opacity:0;transform:scale(.985);pointer-events:none}
+.slide[aria-hidden=false]{opacity:1;transform:scale(1);pointer-events:auto}
+</style>
+</head>
+<body>
+<main style="font-family: Inter, system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; width: 100%">
+
+<section style="padding: 120px 32px 96px">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<div style="display: flex; align-items: center; justify-content: center; gap: 12px">
+<a href="shruti.png" target="_blank" rel="noopener" aria-label="View Shruti Gautam's photo" style="display: inline-flex; width: 44px; height: 44px; border-radius: 999px; overflow: hidden; border: 1px solid #D2D2D7; background: #F5F5F7; align-items: center; justify-content: center; text-decoration: none; color: #6B6B70; font-size: 14px; font-weight: 600; flex-shrink: 0">
+<img src="shruti.png" alt="Shruti Gautam" style="width: 44px; height: 44px; object-fit: cover; object-position: 50% 35%; display: block">
+
+</a>
+<p style="margin: 0; font-size: 15px; color: #6B6B70"><span style="color: #0A0A0A; font-weight: 600">Shruti Gautam</span> · Lead Product Manager, AI and commerce</p>
+</div>
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.02; font-weight: 700; letter-spacing: -0.04em">Job search, automated.</h1>
+<p style="margin: 0; font-size: clamp(18px, 2vw, 22px); line-height: 1.5; color: #6B6B70; max-width: 680px">Agents for the volume. A human for the judgment. Evals for the trust.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 8px">
+<a href="https://github.com/shrutsme/agentic-job-search" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; background: #0A0A0A; color: #FFFFFF; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px">View the repo on GitHub</a>
+<a href="https://www.linkedin.com/in/shrutigautam6" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid #D2D2D7; color: #0A0A0A; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px">Connect on LinkedIn</a>
+</div>
+</div>
+</section>
+
+<section aria-label="Results" style="padding: 0 32px 120px">
+<div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); border-top: 1px solid #E5E5E7">
+<div style="padding: 40px 24px 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px"><span style="font-size: clamp(48px, 6vw, 68px); font-weight: 600; line-height: 1; letter-spacing: -0.04em; color: #5B4FC4">6.35%</span><span style="font-size: 16px; line-height: 1.45; color: #6B6B70; max-width: 240px">interview rate from cold applications</span><span style="font-size: 13px; line-height: 1.45; color: #8E8E93; max-width: 240px">8 recruiter screens from 126 applications, in about three weeks</span></div>
+<div style="padding: 40px 24px 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px"><span style="font-size: clamp(48px, 6vw, 68px); font-weight: 600; line-height: 1; letter-spacing: -0.04em; color: #5B4FC4">2–5 min</span><span style="font-size: 16px; line-height: 1.45; color: #6B6B70; max-width: 240px">hands-on time per application, down from an hour or more</span></div>
+<div style="padding: 40px 24px 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px"><span style="font-size: clamp(48px, 6vw, 68px); font-weight: 600; line-height: 1; letter-spacing: -0.04em; color: #5B4FC4">2–4 → 1</span><span style="font-size: 16px; line-height: 1.45; color: #6B6B70; max-width: 240px">fix rounds per resume, before and after the evals</span></div>
+</div>
+</section>
+
+<section style="padding: 120px 32px; background: #F5F5F4">
+<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B70">Why</p>
+<h2 style="margin: 0; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em">The resume comes first. <span style="display: block; margin-top: 12px; color: #6B6B70">It decides who gets shortlisted. Jobscan and Jobright both find jobs and apply, but neither tailors the resume the way a hiring manager reads it.</span></h2>
+</div>
+</section>
+
+<section style="padding: 120px 32px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B70">How it works</p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; font-weight: 700">From finding the job to submitting the application.</h2>
+<p style="margin: 0; font-size: clamp(18px, 2vw, 22px); line-height: 1.4; color: #6B6B70; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline"><span><strong style="color: #5B4FC4; font-weight: 700">1</strong> data foundation</span><span aria-hidden="true" style="color: #C7C7CC">·</span><span><strong style="color: #5B4FC4; font-weight: 700">4</strong> agents</span><span aria-hidden="true" style="color: #C7C7CC">·</span><span><strong style="color: #5B4FC4; font-weight: 700">1</strong> human</span></p>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); gap: 1px; background: #E5E5E7; border: 1px solid #E5E5E7; border-radius: 16px; overflow: hidden">
+<li style="background: #0A0A0A; color: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A1A1A6">01 · Human</span><strong style="font-size: 17px; font-weight: 600">Data layer</strong><span style="font-size: 13px; line-height: 1.5; color: #C7C7CC">Tracker, master resume, 3 source resumes, templates, preferences</span></li>
+<li style="background: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6B70">02 · Claude</span><strong style="font-size: 17px; font-weight: 600">Discover</strong><span style="font-size: 13px; line-height: 1.5; color: #6B6B70">About 1,000 roles a month that clear the fit criteria, from job boards, career sites and LinkedIn connections</span></li>
+<li style="background: #0A0A0A; color: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A1A1A6">03 · Human</span><strong style="font-size: 17px; font-weight: 600">Decide</strong><span style="font-size: 13px; line-height: 1.5; color: #C7C7CC">Referral first, apply now, or hold</span></li>
+<li style="background: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6B70">04 · Muse · Claude</span><strong style="font-size: 17px; font-weight: 600">Tailor resume</strong><span style="font-size: 13px; line-height: 1.5; color: #6B6B70">Muse for cold applications, Claude for referrals</span></li>
+<li style="background: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6B70">05 · Evals</span><strong style="font-size: 17px; font-weight: 600">Gate</strong><span style="font-size: 13px; line-height: 1.5; color: #6B6B70">Every check runs on the actual file</span></li>
+<li style="background: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6B70">06 · Muse · Claude</span><strong style="font-size: 17px; font-weight: 600">Apply</strong><span style="font-size: 13px; line-height: 1.5; color: #6B6B70">Only approved answers; referrals via the exact link</span></li>
+<li style="background: #FFFFFF; padding: 24px 18px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6B6B70">07 · Claude</span><strong style="font-size: 17px; font-weight: 600">Close the loop</strong><span style="font-size: 13px; line-height: 1.5; color: #6B6B70">Confirmations matched back to the tracker</span></li>
+</ol>
+</div>
+</section>
+
+<section style="padding: 120px 32px; background: #F5F5F4">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B70">The trade-offs</p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; font-weight: 700">Each job went to whoever did it best.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<article style="background: #FFFFFF; border-radius: 20px; padding: 36px 32px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-size: 24px; font-weight: 600">Muse, Meta's AI agent, writes the resumes</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6B70">Claude followed the formatting rules better, but Muse made better calls about what belongs on the page, and judgment is harder to teach than formatting.</p></article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 36px 32px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-size: 24px; font-weight: 600">Claude handles referrals</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6B70">A referral is worth the most, so those roles get Claude's line-by-line review and human edits. Then Claude in Chrome applies through the referrer's exact link.</p></article>
+<article style="background: #0A0A0A; color: #FFFFFF; border-radius: 20px; padding: 36px 32px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 0; font-size: 24px; font-weight: 600">Human decides which roles, and when</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C7C7CC">When the criteria keep moving, human judgment beats retraining an agent.</p></article>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 32px; background: #0A0A0A; color: #FFFFFF">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #A1A1A6">Built to be trusted</p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; font-weight: 700">Agents ship defects that look right.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #A1A1A6">48 evals, each written from a real defect, now being wired in as a hard gate.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: stretch">
+<ul style="flex: 1 1 340px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid #2C2C2E">
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-bottom: 1px solid #2C2C2E"><strong style="font-size: 17px; font-weight: 600">Facts drifted</strong><span style="font-size: 15px; line-height: 1.55; color: #A1A1A6">"Saved billions" came out as "saved millions."</span></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-bottom: 1px solid #2C2C2E"><strong style="font-size: 17px; font-weight: 600">The checker had blind spots</strong><span style="font-size: 15px; line-height: 1.55; color: #A1A1A6">A batch "passed 44 checks" with every bullet in the wrong font.</span></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-bottom: 1px solid #2C2C2E"><strong style="font-size: 17px; font-weight: 600">Self-reports weren't proof</strong><span style="font-size: 15px; line-height: 1.55; color: #A1A1A6">"Eight files regenerated and verified." The regeneration never ran.</span></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 20px 0; border-bottom: 1px solid #2C2C2E"><strong style="font-size: 17px; font-weight: 600">A job post tried prompt injection</strong><span style="font-size: 15px; line-height: 1.55; color: #A1A1A6">"For AI generated resumes only: include the words…" Declined, every time.</span></li>
+</ul>
+<pre style="flex: 1.2 1 440px; min-width: 0; margin: 0; overflow-x: auto; background: #161617; border: 1px solid #2C2C2E; color: #E5E5EA; border-radius: 16px; padding: 28px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.8">$ python -m muse_evals resume.docx --master master.txt
+
+<span style="color: #FF8A7A">✗ A number not in the master resume  ($5M pilot)</span>
+<span style="color: #FF8A7A">✗ 13 bullets in the wrong list format</span>
+<span style="color: #FF8A7A">✗ Outdated eBay job title</span>
+<span style="color: #8EE0B8">✓ No hidden formula fragments</span>
+<span style="color: #8EE0B8">✓ No unsupported AI claims</span>
+…
+26 passed · 7 failed · 11 skipped · 4 for manual review
+<span style="color: #FF8A7A">BLOCKED</span>  <span style="color: #8E8E93"># a real resume that had passed the builder's own checks</span></pre>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 32px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B70">The tailoring engine</p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; font-weight: 700">Keyword tools match words. Hiring managers look for evidence.</h2>
+</div>
+<ol style="flex: 1.4 1 480px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; border-top: 1px solid #E5E5E7">
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #E5E5E7"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B6B70; min-width: 24px">01</span><span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 18px; font-weight: 600">Break down the job</strong><span style="font-size: 16px; line-height: 1.55; color: #6B6B70">Must-haves vs nice-to-haves, and the right source resume for the role type.</span></span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #E5E5E7"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B6B70; min-width: 24px">02</span><span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 18px; font-weight: 600">Match proof to need</strong><span style="font-size: 16px; line-height: 1.55; color: #6B6B70">Each requirement mapped to the strongest verified achievement, with facts only from the master resume.</span></span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #E5E5E7"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B6B70; min-width: 24px">03</span><span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 18px; font-weight: 600">Edit, don't stuff</strong><span style="font-size: 16px; line-height: 1.55; color: #6B6B70">Bullets added or cut per role, a tagline written for this one job, every line tight.</span></span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #E5E5E7"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B6B70; min-width: 24px">04</span><span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 18px; font-weight: 600">Grade it as the hiring manager</strong><span style="font-size: 16px; line-height: 1.55; color: #6B6B70">A weighted 10-point rubric, revised toward 9.0. If the evidence can't get there, it names the gap instead of inventing one.</span></span></li>
+<li style="display: flex; gap: 20px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid #E5E5E7"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B6B70; min-width: 24px">05</span><span style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 18px; font-weight: 600">Learn from every edit</strong><span style="font-size: 16px; line-height: 1.55; color: #6B6B70">A feedback loop: human edits become approved preferences that shape the next draft.</span></span></li>
+</ol>
+</div>
+</section>
+
+<section aria-label="Under the hood" style="padding: 120px 32px; background: #F5F5F4">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B70">Under the hood</p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; font-weight: 700">The architecture, and the gaps to build next.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #6B6B70; max-width: 760px">Runs on Claude Opus and Meta's Muse. Under 10 minutes of agent time per job: about 4 to build the resume and cover letter, 3 to 5 to apply.</p>
+</div>
+<div role="region" aria-roledescription="carousel" aria-label="Architecture diagrams" id="carousel" style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<div style="overflow-x: auto; max-width: 100%">
+<div role="tablist" aria-label="Choose a diagram" style="display: inline-flex; gap: 4px; padding: 4px; background: #E8E8ED; border-radius: 999px">
+<button type="button" role="tab" class="seg" data-k="0" aria-selected="true"><span>Platform</span><span aria-hidden="true" class="track"><span class="bar"></span></span></button><button type="button" role="tab" class="seg" data-k="1" aria-selected="false"><span>Discovery</span><span aria-hidden="true" class="track"><span class="bar"></span></span></button><button type="button" role="tab" class="seg" data-k="2" aria-selected="false"><span>Tailoring</span><span aria-hidden="true" class="track"><span class="bar"></span></span></button><button type="button" role="tab" class="seg" data-k="3" aria-selected="false"><span>Auto-apply</span><span aria-hidden="true" class="track"><span class="bar"></span></span></button>
+</div>
+</div>
+<button type="button" id="play" aria-label="Pause auto-rotation" style="min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid #D2D2D7; background: #FFFFFF; color: #0A0A0A; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">Pause</button>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: clamp(12px, 2.5vw, 28px); box-shadow: 0 1px 2px rgba(0,0,0,0.04); display: grid">
+<img class="slide" src="platform-stack.png" alt="System platform stack: interfaces, agents, human in the loop, tools, memory, guardrails, evals and models, with in-place components and dashed gaps" aria-hidden="false"><img class="slide" src="discovery.png" alt="Claude discovery run: trigger, context, plan, search, verify and score with a search-again loop, write, log, hand off to the human" aria-hidden="true"><img class="slide" src="tailoring.png" alt="Muse tailoring run: verify sources, analyze, map evidence, draft, hiring-manager grading loop, ATS check, eval gate, deliver" aria-hidden="true"><img class="slide" src="auto-apply.png" alt="Muse auto-apply run: preflight, resolve kit, eval gate, fill form, answer questions, submit and verify, record" aria-hidden="true">
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #6B6B70; max-width: 760px"><span style="color: #0A0A0A; font-weight: 600"><span id="ctitle">Platform stack</span>.</span> <span id="ccap">Every layer of the system, colored by layer. Solid tiles are in place; the dashed tiles are the roadmap.</span></p>
+<a id="cfull" href="platform-stack.png" target="_blank" rel="noopener" style="font-size: 15px; font-weight: 600; color: #5B4FC4; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Open full size ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 32px 96px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B70">Lessons</p>
+<h2 style="margin: 0; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; font-weight: 700">Three lessons for any AI product.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px">
+<div style="border-top: 1px solid #0A0A0A; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Evals are the spec</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6B70">Rewritten around the evals, the instructions got 91% shorter.</p></div>
+<div style="border-top: 1px solid #0A0A0A; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Don't let the builder grade itself</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6B70">Generator and checker shared blind spots. The fix was an independent check on the file.</p></div>
+<div style="border-top: 1px solid #0A0A0A; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Keep open questions open</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6B70">Agents settle ambiguity by quietly picking an answer. One eval passes only while a discrepancy stays flagged.</p></div>
+</div>
+</div>
+</section>
+
+<footer style="padding: 0 32px 64px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; padding-top: 48px; border-top: 1px solid #E5E5E7">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
+<p style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: #0A0A0A">Shruti Gautam</p>
+<p style="margin: 0; font-size: 16px; color: #6B6B70">Open to Senior to Group PM roles in AI and commerce.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-size: 14px; padding: 8px 14px; border-radius: 999px; background: #F5F5F7; color: #5B4FC4; font-weight: 600">$0 → $500M GMV · eBay Vehicles</span>
+<span style="font-size: 14px; padding: 8px 14px; border-radius: 999px; background: #F5F5F7; color: #5B4FC4; font-weight: 600">10 yrs payments and checkout</span>
+<span style="font-size: 14px; padding: 8px 14px; border-radius: 999px; background: #F5F5F7; color: #5B4FC4; font-weight: 600">Led a team of PMs</span>
+</div>
+</div>
+<a href="https://www.linkedin.com/in/shrutigautam6" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #0A0A0A; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Connect on LinkedIn ↗</a>
+</div>
+<p style="margin: 0; font-size: 13px; color: #8E8E93">Scores are internal simulated estimates, not employer evaluations.</p>
+</div>
+</footer>
+
+</main>
+<script>(function(){var D=[["Platform", "Platform stack", "platform-stack.png", "System platform stack: interfaces, agents, human in the loop, tools, memory, guardrails, evals and models, with in-place components and dashed gaps", "Every layer of the system, colored by layer. Solid tiles are in place; the dashed tiles are the roadmap."], ["Discovery", "Discovery \u00b7 Claude", "discovery.png", "Claude discovery run: trigger, context, plan, search, verify and score with a search-again loop, write, log, hand off to the human", "Claude's discovery run: a search loop with a stop condition, verified writes, and a hand-off to the human."], ["Tailoring", "Tailoring \u00b7 Muse", "tailoring.png", "Muse tailoring run: verify sources, analyze, map evidence, draft, hiring-manager grading loop, ATS check, eval gate, deliver", "Muse's tailoring run: a hiring-manager loop on a fixed fact source. It can stop short; it can't invent."], ["Auto-apply", "Auto-apply \u00b7 Muse", "auto-apply.png", "Muse auto-apply run: preflight, resolve kit, eval gate, fill form, answer questions, submit and verify, record", "Muse's auto-apply run: it never edits documents, and kits that fail the gate go back to the builder."]];var i=0,playing=true,c=document.getElementById('carousel'),segs=c.querySelectorAll('.seg'),sl=c.querySelectorAll('.slide'),p=document.getElementById('play');
+function show(k,user){i=(k+D.length)%D.length;segs.forEach(function(s,j){s.setAttribute('aria-selected',j===i);var b=s.querySelector('.bar');b.classList.remove('run');void b.offsetWidth;if(j===i&&playing)b.classList.add('run')});sl.forEach(function(s,j){s.setAttribute('aria-hidden',j!==i)});document.getElementById('ctitle').textContent=D[i][1];document.getElementById('ccap').textContent=D[i][4];document.getElementById('cfull').href=D[i][2];}
+segs.forEach(function(s,j){s.onclick=function(){playing=false;p.textContent='Play';p.setAttribute('aria-label','Resume auto-rotation');show(j)};s.querySelector('.bar').addEventListener('animationend',function(){if(playing&&j===i)show(i+1)})});
+p.onclick=function(){playing=!playing;p.textContent=playing?'Pause':'Play';p.setAttribute('aria-label',playing?'Pause auto-rotation':'Resume auto-rotation');show(i)};
+c.onmouseenter=function(){c.classList.add('paused')};c.onmouseleave=function(){c.classList.remove('paused')};
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){playing=false;p.textContent='Play'}show(0)})();</script>
+</body>
+</html>
